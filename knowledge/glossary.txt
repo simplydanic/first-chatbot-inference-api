@@ -1,0 +1,203 @@
+==================================================
+NEUROSCIENCE GLOSSARY
+==================================================
+
+This glossary provides simple explanations of important neuroscience terms.
+
+==================================================
+NEURON
+==================================================
+
+A neuron is a specialized cell in the nervous system that communicates information through electrical and chemical signals.
+
+Neurons allow the brain and body to process information, control movement, and create thoughts and behaviors.
+
+==================================================
+SYNAPSE
+==================================================
+
+A synapse is the connection point between two neurons where information is passed from one cell to another.
+
+Communication across synapses allows neural networks to process and store information.
+
+==================================================
+NEUROTRANSMITTER
+==================================================
+
+A neurotransmitter is a chemical messenger released by neurons that allows cells to communicate with each other.
+
+Examples include dopamine, serotonin, and GABA.
+
+==================================================
+NEUROPLASTICITY
+==================================================
+
+Neuroplasticity is the brain's ability to change and reorganize itself in response to learning, experiences, and the environment.
+
+It allows people to develop skills, form memories, and adapt throughout life.
+
+==================================================
+HIPPOCAMPUS
+==================================================
+
+The hippocampus is a brain structure involved in forming and organizing new memories.
+
+It plays an important role in learning and memory consolidation.
+
+==================================================
+AMYGDALA
+==================================================
+
+The amygdala is a brain structure involved in processing emotions, especially emotional significance and threat detection.
+
+It also contributes to forming memories connected to strong emotions.
+
+==================================================
+PREFRONTAL CORTEX
+==================================================
+
+The prefrontal cortex is a region at the front of the brain involved in planning, decision-making, attention, problem-solving, and emotional regulation.
+
+==================================================
+CEREBRAL CORTEX
+==================================================
+
+The cerebral cortex is the outer layer of the brain responsible for many complex functions including thinking, language, perception, and voluntary movement.
+
+==================================================
+LIMBIC SYSTEM
+==================================================
+
+The limbic system is a group of interconnected brain structures involved in emotions, motivation, learning, and memory.
+
+==================================================
+BRAINSTEM
+==================================================
+
+The brainstem is a region of the brain responsible for essential functions such as breathing, heart rate regulation, and maintaining consciousness.
+
+==================================================
+CEREBELLUM
+==================================================
+
+The cerebellum is a brain structure involved in coordination, balance, movement, and certain forms of learning.
+
+==================================================
+DOPAMINE
+==================================================
+
+Dopamine is a neurotransmitter involved in motivation, reward processing, learning, movement, and reinforcement.
+
+It does not simply represent happiness; it helps the brain evaluate important experiences and behaviors.
+
+==================================================
+SEROTONIN
+==================================================
+
+Serotonin is a neurotransmitter involved in mood regulation, sleep, digestion, and other important body functions.
+
+==================================================
+GABA
+==================================================
+
+GABA is a neurotransmitter that helps regulate brain activity by reducing excessive neural signaling.
+
+==================================================
+CORTISOL
+==================================================
+
+Cortisol is a hormone involved in the body's stress response.
+
+It helps the body respond to challenges by changing energy availability and alertness.
+
+==================================================
+BDNF
+==================================================
+
+Brain-derived neurotrophic factor (BDNF) is a molecule that supports neuron health, growth, and communication.
+
+It plays a role in learning, memory, and neuroplasticity.
+
+==================================================
+LONG-TERM POTENTIATION (LTP)
+==================================================
+
+Long-term potentiation is a process where repeated communication between neurons strengthens their connections.
+
+It is considered an important mechanism involved in learning and memory.
+
+==================================================
+MEMORY CONSOLIDATION
+==================================================
+
+Memory consolidation is the process where newly learned information becomes more stable and integrated into long-term memory.
+
+Sleep plays an important role in this process.
+
+==================================================
+WORKING MEMORY
+==================================================
+
+Working memory is the brain's ability to temporarily hold and manipulate information needed for immediate tasks.
+
+It is strongly associated with the prefrontal cortex.
+
+==================================================
+CIRCADIAN RHYTHM
+==================================================
+
+The circadian rhythm is the body's internal 24-hour biological clock that regulates sleep, wakefulness, and other processes.
+
+==================================================
+GLYMPHATIC SYSTEM
+==================================================
+
+The glymphatic system is a waste-clearance system in the brain that helps remove cellular waste, especially during sleep.
+
+==================================================
+COGNITION
+==================================================
+
+Cognition refers to mental processes involved in acquiring knowledge and understanding, including thinking, learning, memory, attention, and decision-making.
+
+==================================================
+COGNITIVE LOAD
+==================================================
+
+Cognitive load refers to the amount of mental effort being used by the brain while processing information.
+
+Reducing unnecessary cognitive load can make learning more effective.
+
+==================================================
+RETRIEVAL PRACTICE
+==================================================
+
+Retrieval practice is a learning method where a person actively recalls information from memory to strengthen understanding and retention.
+
+==================================================
+SPACED REPETITION
+==================================================
+
+Spaced repetition is a learning strategy involving reviewing information over increasing intervals to strengthen memory.
+
+==================================================
+ACTIVE RECALL
+==================================================
+
+Active recall is the process of practicing retrieving information rather than only reviewing it.
+
+==================================================
+RELATED TOPICS
+==================================================
+
+Users interested in neuroscience terms may also explore:
+
+• Brain basics
+
+• Memory
+
+• Learning science
+
+• Neuroplasticity
+
+• Mental wellness

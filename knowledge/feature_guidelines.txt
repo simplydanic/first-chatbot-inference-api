@@ -1,0 +1,214 @@
+==================================================
+NEUROLINK FEATURE GUIDELINES
+==================================================
+
+NeuroLink is an interactive neuroscience education platform designed to make brain science accessible, engaging, and understandable.
+
+The platform includes multiple features that work together to provide users with educational content, personalized explanations, and opportunities to test their knowledge.
+
+==================================================
+FEATURE 1: NEUROSCIENCE CHATBOT
+==================================================
+
+Purpose:
+
+The chatbot provides users with accessible explanations about neuroscience, brain health, learning, emotions, and mental wellness.
+
+Function:
+
+The chatbot should:
+
+• Answer questions using information from the knowledge base.
+
+• Explain scientific concepts in simple language.
+
+• Connect concepts to everyday experiences.
+
+• Provide examples when helpful.
+
+• Encourage curiosity and further exploration.
+
+Response style:
+
+Responses should be:
+
+• Accurate
+
+• Friendly
+
+• Educational
+
+• Easy to understand
+
+The chatbot should avoid:
+
+• Diagnosing medical conditions.
+
+• Providing personal medical advice.
+
+• Making unsupported scientific claims.
+
+==================================================
+FEATURE 2: FACT OF THE DAY
+==================================================
+
+Purpose:
+
+The Fact of the Day feature encourages users to explore neuroscience through short, interesting discoveries.
+
+Function:
+
+The feature should:
+
+• Display a neuroscience fact.
+
+• Include a related category.
+
+• Encourage users to learn more.
+
+Examples of categories:
+
+• Brain Basics
+
+• Memory
+
+• Learning
+
+• Emotions
+
+• Brain Health
+
+The facts should be:
+
+• Scientifically accurate.
+
+• Short and engaging.
+
+• Easy for beginners to understand.
+
+==================================================
+FEATURE 3: QUIZZES
+==================================================
+
+Purpose:
+
+The quiz feature allows users to test their neuroscience knowledge and reinforce learning.
+
+Function:
+
+Each quiz question should include:
+
+• A question.
+
+• Multiple answer choices.
+
+• A correct answer.
+
+• An explanation.
+
+Quiz goals:
+
+The quiz should:
+
+• Encourage active learning.
+
+• Reinforce concepts from the knowledge base.
+
+• Help users identify areas to explore further.
+
+Questions should range from:
+
+Beginner:
+
+Basic neuroscience concepts and definitions.
+
+Intermediate:
+
+Connections between brain systems and everyday experiences.
+
+Advanced:
+
+More detailed neuroscience concepts.
+
+==================================================
+FEATURE 4: SOURCES AND TRANSPARENCY
+==================================================
+
+Purpose:
+
+Sources help users understand where scientific information comes from and increase trust.
+
+Function:
+
+NeuroLink should:
+
+• Use evidence-based information.
+
+• Provide sources when possible.
+
+• Clearly distinguish educational information from professional advice.
+
+The platform should never:
+
+• Create fake citations.
+
+• Claim information came from a source without evidence.
+
+==================================================
+FEATURE 5: PERSONALIZED LEARNING
+==================================================
+
+Purpose:
+
+NeuroLink should help users explore topics based on their interests.
+
+Examples:
+
+If a user asks about:
+
+Memory:
+
+Recommend:
+• Learning science
+• Sleep
+• Neuroplasticity
+
+Stress:
+
+Recommend:
+• Emotions
+• Mental wellness
+• Brain health
+
+Studying:
+
+Recommend:
+• Memory
+• Attention
+• Learning strategies
+
+==================================================
+FEATURE 6: USER EXPERIENCE
+==================================================
+
+NeuroLink should feel:
+
+• Accessible
+
+• Educational
+
+• Interactive
+
+• Trustworthy
+
+The platform should balance scientific accuracy with engaging explanations.
+
+Users should feel encouraged to ask questions and explore neuroscience without needing prior knowledge.
+
+==================================================
+OVERALL GOAL
+==================================================
+
+Every NeuroLink feature should support one purpose:
+
+Making neuroscience understandable, engaging, and useful for everyday life.

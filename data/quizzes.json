@@ -1,0 +1,266 @@
+[
+  {
+    "question": "What part of the brain plays an important role in forming new memories?",
+    "options": [
+      "Amygdala",
+      "Hippocampus",
+      "Cerebellum",
+      "Brainstem"
+    ],
+    "answer": "Hippocampus",
+    "explanation": "The hippocampus helps create and organize new long-term memories."
+  },
+  {
+    "question": "What is neuroplasticity?",
+    "options": [
+      "The brain's ability to change and adapt",
+      "The process of forgetting all memories",
+      "The growth of only new brain cells",
+      "The speed of electrical signals in neurons"
+    ],
+    "answer": "The brain's ability to change and adapt",
+    "explanation": "Neuroplasticity allows the brain to reorganize itself through learning, experiences, and environmental changes."
+  },
+  {
+    "question": "Which neurotransmitter is strongly associated with motivation and reward?",
+    "options": [
+      "Dopamine",
+      "Cortisol",
+      "Melatonin",
+      "Insulin"
+    ],
+    "answer": "Dopamine",
+    "explanation": "Dopamine plays an important role in motivation, reward processing, and learning."
+  },
+  {
+    "question": "Why is sleep important for learning?",
+    "options": [
+      "It allows the brain to consolidate memories",
+      "It stops all brain activity",
+      "It removes all emotions",
+      "It prevents neurons from communicating"
+    ],
+    "answer": "It allows the brain to consolidate memories",
+    "explanation": "Sleep helps stabilize and organize newly learned information."
+  },
+  {
+    "question": "Which brain region is involved in decision-making and emotional regulation?",
+    "options": [
+      "Prefrontal cortex",
+      "Brainstem",
+      "Spinal cord",
+      "Occipital lobe"
+    ],
+    "answer": "Prefrontal cortex",
+    "explanation": "The prefrontal cortex supports planning, reasoning, attention, and regulating responses."
+  },
+  {
+    "question": "What happens when neurons repeatedly communicate with each other?",
+    "options": [
+      "Their connections can become stronger",
+      "They immediately disappear",
+      "The brain stops learning",
+      "All memories are erased"
+    ],
+    "answer": "Their connections can become stronger",
+    "explanation": "Repeated neural activity can strengthen connections through processes such as long-term potentiation."
+  },
+  {
+    "question": "Which strategy is most effective for strengthening memory?",
+    "options": [
+      "Active recall",
+      "Only rereading notes",
+      "Avoiding practice",
+      "Studying while distracted"
+    ],
+    "answer": "Active recall",
+    "explanation": "Active recall strengthens retrieval pathways by requiring the brain to actively access information."
+  },
+  {
+    "question": "What system helps remove waste products from the brain during sleep?",
+    "options": [
+      "Glymphatic system",
+      "Digestive system",
+      "Respiratory system",
+      "Endocrine system"
+    ],
+    "answer": "Glymphatic system",
+    "explanation": "The glymphatic system helps clear cellular waste from the brain, especially during sleep."
+  },
+  {
+    "question": "Does the brain stop changing after childhood?",
+    "options": [
+      "No, the brain continues changing throughout life",
+      "Yes, completely",
+      "Only during sleep",
+      "Only after injury"
+    ],
+    "answer": "No, the brain continues changing throughout life",
+    "explanation": "Neuroplasticity allows the brain to adapt and learn throughout life."
+  },
+  {
+    "question": "Why does multitasking often reduce performance?",
+    "options": [
+      "The brain switches attention between tasks",
+      "The brain can only store one memory",
+      "Neurons stop working",
+      "The brain loses energy permanently"
+    ],
+    "answer": "The brain switches attention between tasks",
+    "explanation": "The brain usually switches between tasks instead of completing multiple complex tasks at the same time."
+  },
+  {
+    "question": "Which of the following brain regions is responsible for understanding the meaning of words?",
+    "options": [
+      "Cerebellum",
+      "Corpus Callosum",
+      "Wernicke's Area",
+      "Broca's Area"
+    ],
+    "answer": "Wernicke's Area",
+    "explanation": "Wernicke's Area is located in the temporal lobe, enabling the comprehension of words."
+  },
+  {
+    "question": "What percentage of the human brain is made of fat?",
+    "options": [
+      "40%",
+      "50%",
+      "60%",
+      "70%"
+    ],
+    "answer": "60%",
+    "explanation": "The text states that 60% of the human brain is made of fat, making it the fattiest organ in the human body."
+  },
+  {
+    "question": "At what age does the human brain fully develop",
+    "options": [
+      "18",
+      "21",
+      "25",
+      "30"
+    ],
+    "answer": "25",
+    "explanation": "the brain does not fully develop until the age of 25."
+   },
+  {
+    "question": "Which waste-clearance system is triggered during deep NREM sleep to flush out toxic proteins like beta-amyloid?",
+    "options": [
+      "Lymphatic system",
+      "Glymphatic system",
+      "HPA axis",
+      "Synaptic pruning system"
+    ],
+    "answer": "Glymphatic system",
+    "explanation": "Deep NREM sleep triggers the glymphatic system, which acts as a waste-clearance mechanism to flush out cellular debris."
+     },
+    {
+    "question": "Which brain region serves as the primary processing hub for emotions, instantly triggering physiological responses?",
+    "options": [
+      "Prefrontal cortex",
+      "Cerebellum",
+      "Amygdala",
+      "Brainstem"
+    ],
+    "answer": "Amygdala",
+    "explanation": "The limbic system, particularly the amygdala, acts as the primary emotional processing hub."
+   },
+  {
+    "question": "What is long-term potentiation (LTP) associated with at the cellular level?",
+    "options": [
+      "The metabolic rate of interneurons",
+      "The clearing of toxic proteins during sleep",
+      "The strengthening of synaptic connections through repeated firing",
+      "The physical damage caused by high levels of cortisol"
+    ],
+    "answer": "The strengthening of synaptic connections through repeated firing",
+    "explanation": "At the cellular level, learning occurs when neurons fire together repeatedly, strengthening their connections—a phenomenon known as long-term potentiation."
+   },
+  {
+    "question": "How is explicit memory (conscious facts and events) primarily processed?",
+    "options": [
+      "By the cerebellum and basal ganglia",
+      "By the hippocampus",
+      "By the brainstem",
+      "By the spinal cord"
+    ],
+    "answer": "By the hippocampus",
+    "explanation": "The text states that explicit memory is processed by the hippocampus, while implicit memory is managed by the cerebellum and basal ganglia."
+   },
+  {
+    "question": "What is the brain's lifelong ability to structurally and functionally reorganize itself in response to learning or injury called?",
+    "options": [
+      "Active recall",
+      "Top-down attention",
+      "Cognitive gating",
+      "Neuroplasticity"
+    ],
+    "answer": "Neuroplasticity",
+    "explanation": "Neuroplasticity is defined as the brain's lifelong ability to adaptively reshape its wiring."
+   },
+  {
+    "question": "According to neuroscience, which of the following common beliefs about the brain is a proven myth?",
+    "options": [
+      "The brain runs on about 20 watts of power.",
+      "Humans only use 10% of their brains.",
+      "The brain has no pain receptors.",
+      "Brain information can travel up to 350 miles per hour."
+    ],
+    "answer": "Humans only use 10% of their brains.",
+    "explanation": "Imaging technology shows that every square millimeter of the brain is active over the course of a normal day, disproving the 10% myth."
+   },
+  {
+    "question": "What chemical messenger is primarily responsible for mood stabilization in the brain?",
+    "options": [
+      "Serotonin",
+      "Dopamine",
+      "GABA",
+      "Cortisol"
+    ],
+    "answer": "Serotonin",
+    "explanation": "The text notes that serotonin is associated with mood stabilization, dopamine with motivation/reward, and GABA with calmness."
+   },
+  {
+    "question": "What is the cognitive equivalent of one sleepless night for your brain?",
+    "options": [
+      "Having the focus of a 4-year-old",
+      "Being legally drunk",
+      "Experiencing chronic physical stress",
+      "Losing 10% of your neural connections"
+    ],
+    "answer": "Being legally drunk",
+    "explanation": "The text highlights that, to your brain, one sleepless night is the cognitive equivalent of being legally drunk."
+   },
+  {
+    "question": "On average, how many neurons does the human brain have?",
+    "options": [
+      "67,000",
+      "23 Million",
+      "86 Billion",
+      "125 Trillion"
+    ],
+    "answer": "86 Billion",
+    "explanation": "Did you know that younger children have close to 100 Billion neurons? However, as they grow older, the number decreases due to synaptic pruning."
+    },
+   {
+    "question": "Which of the following neuronal structures is primarily affected by Multiple Sclerosis (MS)?",
+    "options": [
+      "Myelin Sheath",
+      "Axon Hillock",
+      "Dendrites",
+      "Calcium Channels"
+    ],
+    "answer": "Myelin Sheath",
+    "explanation": "Multiple Sclerosis is an autoimmune disease that affects the central nervous system. It affects the myelin sheathe, resulting in symptoms such as muscle weakness."
+    },
+   {
+    "question": "Which of the following is NOT a structure of the brain stem?",
+    "options": [
+      "Midbrain",
+      "Pituatary Gland",
+      "Medulla Oblongata",
+      "Pons"
+    ],
+    "answer": "Pituatary Gland",
+    "explanation": "The pituatary gland is attached to the hypothalamus, both of which are located in the forebrain."
+  }
+]
